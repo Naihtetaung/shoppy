@@ -1,8 +1,72 @@
-@import "tailwindcss";
+@import "tailwindcss/base";
+@import "@radix-ui/themes/styles.css";
+
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --orange: 16 97% 59%; /* HSL for approx. #FF5500 */
+  /* Dark/Black for background/text */
+  --black: 0 0% 13%; /* Dark gray/near black for good contrast */
+  --white: 0 0% 100%;
+
+  /* Base Colors */
+  --background: var(--white); /* White background for main content area */
+  --foreground: var(--black); /* Dark text color */
+  
+  /* Primary (Accent) Color */
+  --primary: var(--soundcloud-orange); /* The main action color */
+  --primary-foreground: var(--white); /* White text on the orange */
+  
+  /* Secondary Colors (Muted/UI elements) */
+  --secondary: 0 0% 95%; /* Very light gray for backgrounds */
+  --secondary-foreground: 0 0% 20%; /* Darker gray for text/icons on secondary */
+  
+  /* Card/Popover */
+  --card: var(--white);
+  --card-foreground: var(--black);
+  --popover: var(--white);
+  --popover-foreground: var(--black);
+
+  /* Muted/Gray Colors */
+  --muted: 0 0% 90%; /* Light gray for subtle UI elements */
+  --muted-foreground: 0 0% 40%; /* Medium gray for supporting text (like time stamps) */
+  --gray: 0 0% 40%;
+  --gray01: 0 0% 93%;
+  --gray02: 0 0% 87%;
+  --light-gray: 0 0% 96%;
+  
+  /* Border/Input/Ring */
+  --border: 0 0% 85%; /* Light gray border */
+  --input: 0 0% 80%; /* Slightly darker gray for input borders */
+  --ring: var(--soundcloud-orange); /* Orange ring for focus state */
+  
+  /* Other Utility Colors */
+  --title: var(--black);
+  --label: 0 0% 27%;
+  --destructive: 355 67% 51%; /* Red for errors (kept similar to original) */
+  --destructive-foreground: var(--white);
+  
+  /* Chart/Graph Colors (A vibrant palette including the orange) */
+  --chart-1: var(--soundcloud-orange); 
+  --chart-2: 200 80% 50%; /* A bright blue */
+  --chart-3: 120 70% 40%; /* A deep green */
+  --chart-4: 300 60% 60%; /* A nice magenta */
+  --chart-5: 40 90% 65%; /* A warm yellow */
+
+  /* Custom variables from your original list adjusted for theme */
+  --shadow-color: 0, 0%, 0%, 0.1;
+  --shadow-color-2: 0, 0%, 0%, 0.05;
+  --text-red: 355 67% 51%;
+  --text-black: var(--black);
+  --text-muted-gray: var(--muted-foreground);
+  --text-green: 151 74% 23%;
+  --bg-light-red: 355 67% 51% 0.102;
+  --darkblue: 225 35% 37% 1; /* Keeping original secondary color as darkblue for compatibility */
+  --text-blue: 225 52% 49%;
+
+  /* Radius (kept original value) */
+  --radius: 0.5rem;
 }
 
 @theme inline {
