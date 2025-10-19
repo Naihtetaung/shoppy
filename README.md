@@ -13,7 +13,7 @@ pnpm dev
 # or
 bun dev
 ```
-
+create an .env file and add NEXT_PUBLIC_SUPABASE_URL=https://qhvodhjzmhsmaqjpzdo.supabase.co & NEXT_PUBLIC_SUPABASE_ANON_KEY=eyjnbG... (Not require semicolumn)
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
